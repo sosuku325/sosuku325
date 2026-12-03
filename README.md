@@ -24,9 +24,6 @@ I enjoy building small tools, desktop applications, and experimental projects.
 - [HomePage](https://sosuku.com/)
 - [personal](https://sosuku.jp/)
 - [DomainList](https://sosuku.link/)
-- [SOSUProxy](https://sosuproxy.sosuku.site/)
-- [SOSUTUBE](https://sosutube.sosuku.site/)
-- [Survey](https://qr.sosuku.site/)
 - [TASHIRO HOUGEKI](https://tashiro.sosuku.site/)
 - [FileDrop](https://filedrop.sosuku.com/)
 
